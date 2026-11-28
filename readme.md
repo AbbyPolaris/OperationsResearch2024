@@ -218,6 +218,21 @@ This project brings together production planning, raw-material allocation, suppl
 
 For the full formulation, annotated implementation, detailed solver outputs, and sensitivity experiments, consult [`OR_PROJECT_PHASE_2.pdf`](OR_PROJECT_PHASE_2.pdf) and [`model.ipynb`](model.ipynb).
 
+
+
+## Team
+
+Operations Research I Project
+
+Developed by:
+
+- Aylin Ayati Afin
+- Erfan Bidmeshki
+- Kayrod Donyadide
+- Abbas Ebrahimi
+
+
+
 ---
 
 *Academic operations research project — Fall 2024.*
